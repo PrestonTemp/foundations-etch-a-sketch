@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: red;
+    flex-flow: column nowrap;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    height: 60px;
+    width: 230px;
+}
+
+.container{
+    border: 2px solid black;
+    margin: 50px;
+    height: 600px;
+    width: 600px;
+    background-color: yellow;
+    display: flex;
+    flex-flow: row wrap;
+}
